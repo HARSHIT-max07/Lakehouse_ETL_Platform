@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# Logs
+logs/
+*.log
+
+# Data Outputs
+data/bronze/
+data/silver/
+data/gold/
+data/raw/
+
+# Spark
+spark-warehouse/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Airflow Logs
+airflow/logs/
